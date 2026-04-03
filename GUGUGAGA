@@ -1,0 +1,70 @@
+
+ <!DOCTYPE html>
+<html>
+<title>HTML Tutorial</title>
+<style>
+        /* Стили страницы */
+        body {
+  margin: 0;
+  height: 100vh;
+  background: black;
+  background-image: radial-gradient(white 1px, transparent 1px);
+  background-size: 20px 20px;
+  animation: moveBg 5s linear infinite;
+}
+
+@keyframes moveBg {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 100px 100px;
+  }
+}
+
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+
+        p {
+            font-size: 16px;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        .neon {
+  color: #fff;
+  font-size: 40px;
+  text-align: center;
+  text-shadow: 
+    0 0 5px #00f0ff,
+    0 0 10px #00f0ff,
+    0 0 20px #00f0ff,
+    0 0 40px #00f0ff;
+    </style>
+<body>
+ <h1 class="neon">Топ 3 любимых фильма</h1>
+ <h2>От Адама Гильмутдинова</h2>
+ <hr>
+ <ol>
+ <li class="neon">Человек паук <<Нет пути домой>></li>
+ <img width="200"  src="https://avatars.mds.yandex.net/get-kinopoisk-image/4303601/dba99f82-a508-42c4-8230-c7fae9512a62/1920x">
+ <br>
+<a href="https://lordfilm-venom.ru/chelovek-pauk-net-puti-domoy-2021/">Смотреть сейчас в афигенном качестве </a>
+<li class="neon">Сериал <<Папины дочки новые>></li>
+ <img width="200"  src="https://avatars.mds.yandex.net/get-kinopoisk-image/10835644/e339baa0-2328-4fa8-aa60-1b686e8db944/1920x">
+ <br>
+<a href="https://okko.tv/serial/papiny-dochki-novye">Смотреть сейчас в афигенном качестве </a>
+<li class="neon">Чёрный Адам</li>
+ <img width="200"  src="https://m.media-amazon.com/images/M/MV5BYmM3OTM4NDktMmI2NS00OWU0LTg4OTQtNjZhMmFkYjhmOGY1XkEyXkFqcGc@._V1_.jpg">
+ <br>
+<a href="https://grean-lantern-lordfilms.ru/film/chyornyj-adam-2022/">Смотреть сейчас в афигенном качестве </a>
+ </ol>
+
+</body>
+</html>
